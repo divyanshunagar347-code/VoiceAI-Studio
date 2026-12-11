@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VoiceAI Studio</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header>
+        <div class="logo">🎙️ VoiceAI Studio</div>
+        <span class="free-tag">FREE AI VOICE</span>
+    </header>
+
+    <main>
+        <section class="hero">
+            <h1>Turn Your Text Into <span>Speech</span></h1>
+            <p>Convert your words into natural-sounding speech.</p>
+        </section>
+
+        <section class="generator">
+
+            <label for="textInput">Enter Your Script</label>
+
+            <textarea id="textInput" placeholder="Type or paste your text here..."></textarea>
+            <div class="upload-area">
+    <label for="fileInput">Upload Script (.txt)</label>
+    <input type="file" id="fileInput" accept=".txt,text/plain">
+</div>
+
+            <div class="word-count">
+                <span id="wordCount">0 words</span>
+            </div>
+
+            <div class="settings">
+
+                <div class="setting">
+                    <label for="language">Language</label>
+                    <select id="language">
+                        <option value="en">English</option>
+                        <option value="hi">Hindi</option>
+                    </select>
+                </div>
+
+                <div class="setting">
+                    <label for="voice">Voice</label>
+                    <select id="voice">
+                        <option value="">Loading voices...</option>
+                    </select>
+                </div>
+
+                <div class="setting">
+                    <label for="speed">Speech Speed: <span id="speedValue">1x</span></label>
+                    <input type="range" id="speed" min="0.5" max="2" step="0.1" value="1">
+                </div>
+
+            </div>
+
+            <div class="buttons">
+                <button id="generateBtn">▶ Generate Speech</button>
+                <button id="stopBtn" class="stop-btn">■ Stop</button>
+            </div>
+
+            <p id="status">Ready to generate your speech.</p>
+
+            <div class="download-area">
+                <h3>Your Audio</h3>
+                <p>Audio download will be available after connecting the AI voice engine.</p>
+            </div>
+
+        </section>
+    </main>
+
+    <footer>
+        Made with ❤️ using VoiceAI Studio
+    </footer>
+    <iframe id="mithiFrame" src="/mithi-demo/" hidden></iframe>
+    <script src="js/app.js"></script>
+</body>
+</html>
